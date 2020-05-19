@@ -3,9 +3,9 @@
 All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
-## [Unreleased]()
+## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 
-## [1.10.0-alpha.27]() - 2020-05-19
+## [1.10.0-alpha.27](https://github.com/LuccasGianesini/solari/releases/tag/1.10.0-alpha.27) - 2020-05-19
 ### Added
 * Loki grpc serilog sink in Titan.
 * `LokiLabelProvider` in Titan.
