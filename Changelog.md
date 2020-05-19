@@ -3,8 +3,9 @@
 All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
-## Unreleased
+## [Unreleased]
 
+## [1.10.0-alpha.27] - 2020-05-19
 ### Added
 * Loki grpc serilog sink in Titan.
 * `LokiLabelProvider` in Titan.
@@ -22,3 +23,5 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Seq Serilog sink.
 * Greylog Serilog sink.
 * Seq metrics publisher.
+
+
