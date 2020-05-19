@@ -4,10 +4,18 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+
+## [1.10.0-alpha.35](https://github.com/LuccasGianesini/solari/releases/tag/1.10.0-alpha.35) - 2020-05-19
 ### Changed
-* Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.3 to 3.1.4
-* Bump AspNetCore.HealthChecks.Publisher.Prometheus from 3.1.1 to 3.1.3
-  
+* Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.3 to 3.1.4.
+* Bump AspNetCore.HealthChecks.Publisher.Prometheus from 3.1.1 to 3.1.3.
+* Bump Microsoft.Extensions.Configuration.Binder from 3.1.3 to 3.1.4.
+* Bump Microsoft.Extensions.Caching.Abstractions from 3.1.3 to 3.1.4.
+* Bump Microsoft.Extensions.Hosting from 3.1.3 to 3.1.4.
+* Bump Microsoft.Extensions.Http from 3.1.3 to 3.1.4.
+* Bump Microsoft.Extensions.Http.Polly from 3.1.3 to 3.1.4.
+* Bump Microsoft.Extensions.Logging.Abstractions from 3.1.3 to 3.1.4.
+* Bump Microsoft.NET.Test.Sdk from 16.6.0 from 16.6.1.
 
 
 
@@ -29,5 +37,3 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Seq Serilog sink.
 * Greylog Serilog sink.
 * Seq metrics publisher.
-
-
