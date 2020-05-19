@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+### Changed
+* Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.3 to 3.1.4
+* Bump AspNetCore.HealthChecks.Publisher.Prometheus from 3.1.1 to 3.1.3
+  
+
+
 
 ## [1.10.0-alpha.27](https://github.com/LuccasGianesini/solari/releases/tag/1.10.0-alpha.27) - 2020-05-19
 ### Added
