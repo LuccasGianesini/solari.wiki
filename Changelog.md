@@ -7,7 +7,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ### Added
 * Loki grpc serilog sink in Titan.
-* LokiLabelProvider in Titan.
+* `LokiLabelProvider` in Titan.
 
 ### Changed
 * `ToLowerInvariant()` to `ToUpperInvariant()` in `TitanLibHelper.GetLogLevel()`.
