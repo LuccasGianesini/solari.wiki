@@ -13,7 +13,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ### Changed
 * Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`
-* 
+* Callisto conventions are now only applied on classes that implement `IDocumentRoot` or `IDocumentNode` interfaces.
 
 ### Removed
 * `NullOperationInstanceMessage` method at `CallistoOperationHelper` 
