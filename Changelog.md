@@ -1,9 +1,29 @@
 # Changelog
 
 All notable changes to this project will be documented in this file.
-The format is based on Keep a Changelog, and this project adheres to Semantic Versioning.
+The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+### Added
+* `CallistoOperationExtensions` class
+* FluntValidation version 8.6.2
+* Validators for the `ICallistoOperation<T>`
+* `PreExecutionCheck<T>` method at `CallistoOperationHelper`
+* Per `ICallistoOperation<T>` factories.
+
+### Changed
+* Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`
+* 
+
+### Removed
+* `NullOperationInstanceMessage` method at `CallistoOperationHelper` 
+* `NullDefinitionMessage` method at `CallistoOperationHelper`
+* `ÌCallistoOperationFactory` interface
+* Unnecessary methods and properties from `ICallistoOperation<T>`
+
+
+## [1.10.0]() - 2020-05-14
+
 ### Added
 * Loki grpc serilog sink in Titan.
 * `LokiLabelProvider` in Titan.
