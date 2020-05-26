@@ -10,16 +10,16 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Validators for the `ICallistoOperation<T>`.
 * `PreExecutionCheck<T>` method at `CallistoOperationHelper`.
 * `ICallistoDeleteOperationFactory` interface and implementation.
-* `CallistoUpdateOperationFactory` interface and implementation.
-* `CallistoReplaceOperationFactory` interface and implementation.
-* `CallistoQueryOperationFactory` interface and implementation.
-* `CallistoInsertOperationFactory` interface and implementation.
+* `ICallistoUpdateOperationFactory` interface and implementation.
+* `ICallistoReplaceOperationFactory` interface and implementation.
+* `ICallistoQueryOperationFactory` interface and implementation.
+* `ICallistoInsertOperationFactory` interface and implementation.
 * Property `ConnectionString` on `CallistoConnectorOptions` class.
 * Ability to connect to mongodb using a connection string.
 * ExceptionHandling middleware (Vanth)
 
 ### Changed
-* Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`.
+* Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>` and `IDefaultCallistoInsert<T>` to `IDefaultCallistoInsertOne<T>`.
 * Callisto conventions are now only applied on classes that implement `IDocumentRoot` or `IDocumentNode` interfaces.
 * Bump App.Metrics.AspNetCore.Endpoints from 4.0.0-preview1.0.9 to 4.0.0 #37.
 * Bump App.Metrics.Extensions.Hosting from 4.0.0-preview1.0.9 to 4.0.0 #38.
@@ -31,6 +31,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Bump App.Metrics.AspNetCore.Tracking from 4.0.0-preview1.0.9 to 4.0.0 #44.
 * Bump App.Metrics from 4.0.0-preview1.0.9 to 4.0.0 #45.
 * Bump App.Metrics.Reporting.InfluxDB from 4.0.0-preview1.0.9 to 4.0.0 #46.
+* Classes `CommonResponse` `CommonErrorResponse` and `CommonDetailedErrorResponse` `ToString()` method now return a JSON.
+* Property ApplicationName in `ApplicationOptions` class is now get only.
 
 
 ### Removed
