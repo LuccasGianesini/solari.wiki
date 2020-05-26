@@ -39,7 +39,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `NullOperationInstanceMessage` method at `CallistoOperationHelper`.
 * `NullDefinitionMessage` method at `CallistoOperationHelper`.
 * `ÌCallistoOperationFactory` interface.
-* Unnecessary methods and properties from `ICallistoOperation<T>` and its implementations.
+* Unnecessary methods and properties from `ICallistoOperation<T>` interface and its implementations.
 
 ### Fixed
 * System.NotSupportedException when adding Vanth.
