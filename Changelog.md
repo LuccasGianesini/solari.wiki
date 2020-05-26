@@ -5,24 +5,39 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 ### Added
-* `CallistoOperationExtensions` class
-* FluntValidation version 8.6.2
-* Validators for the `ICallistoOperation<T>`
-* `PreExecutionCheck<T>` method at `CallistoOperationHelper`
-* Per `ICallistoOperation<T>` factories.
+* `CallistoOperationExtensions` class.
+* Installed FluntValidation 8.6.2.
+* Validators for the `ICallistoOperation<T>`.
+* `PreExecutionCheck<T>` method at `CallistoOperationHelper`.
+* `ICallistoDeleteOperationFactory` interface and implementation.
+* `CallistoUpdateOperationFactory` interface and implementation.
+* `CallistoReplaceOperationFactory` interface and implementation.
+* `CallistoQueryOperationFactory` interface and implementation.
+* `CallistoInsertOperationFactory` interface and implementation.
 
 ### Changed
-* Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`
+* Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`.
 * Callisto conventions are now only applied on classes that implement `IDocumentRoot` or `IDocumentNode` interfaces.
+* Bump App.Metrics.AspNetCore.Endpoints from 4.0.0-preview1.0.9 to 4.0.0 #37.
+* Bump App.Metrics.Extensions.Hosting from 4.0.0-preview1.0.9 to 4.0.0 #38.
+* Bump App.Metrics.Formatters.Prometheus from 4.0.0-preview1.0.9 to 4.0.0 #39.
+* Bump App.Metrics.Extensions.DependencyInjection from 4.0.0-preview1.0.9 to 4.0.0 #40.
+* Bump App.Metrics.Formatters.InfluxDB from 4.0.0-preview1.0.9 to 4.0.0 #41.
+* Bump App.Metrics.AspNetCore.Hosting from 4.0.0-preview1.0.9 to 4.0.0 #42.
+* Bump App.Metrics.AspNetCore.Mvc from 4.0.0-preview1.0.9 to 4.0.0 #43.
+* Bump App.Metrics.AspNetCore.Tracking from 4.0.0-preview1.0.9 to 4.0.0 #44.
+* Bump App.Metrics from 4.0.0-preview1.0.9 to 4.0.0 #45.
+* Bump App.Metrics.Reporting.InfluxDB from 4.0.0-preview1.0.9 to 4.0.0 #46.
+
 
 ### Removed
-* `NullOperationInstanceMessage` method at `CallistoOperationHelper` 
-* `NullDefinitionMessage` method at `CallistoOperationHelper`
-* `ÌCallistoOperationFactory` interface
-* Unnecessary methods and properties from `ICallistoOperation<T>`
+* `NullOperationInstanceMessage` method at `CallistoOperationHelper`.
+* `NullDefinitionMessage` method at `CallistoOperationHelper`.
+* `ÌCallistoOperationFactory` interface.
+* Unnecessary methods and properties from `ICallistoOperation<T>` and its implementations.
 
 
-## [1.10.0]() - 2020-05-14
+## [1.10.0](https://github.com/LuccasGianesini/solari/releases/tag/v1.10.0) - 2020-05-14
 
 ### Added
 * Loki grpc serilog sink in Titan.
