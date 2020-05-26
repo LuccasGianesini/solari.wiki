@@ -16,6 +16,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `CallistoInsertOperationFactory` interface and implementation.
 * Property `ConnectionString` on `CallistoConnectorOptions` class.
 * Ability to connect to mongodb using a connection string.
+* ExceptionHandling middleware (Vanth)
 
 ### Changed
 * Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`.
