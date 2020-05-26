@@ -14,6 +14,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `CallistoReplaceOperationFactory` interface and implementation.
 * `CallistoQueryOperationFactory` interface and implementation.
 * `CallistoInsertOperationFactory` interface and implementation.
+* Property `ConnectionString` on `CallistoConnectorOptions` class.
+* Ability to connect to mongodb using a connection string.
 
 ### Changed
 * Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>`.
@@ -36,6 +38,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `ÌCallistoOperationFactory` interface.
 * Unnecessary methods and properties from `ICallistoOperation<T>` and its implementations.
 
+### Fixed
+* System.NotSupportedException when adding Vanth.
 
 ## [1.10.0](https://github.com/LuccasGianesini/solari/releases/tag/v1.10.0) - 2020-05-14
 
