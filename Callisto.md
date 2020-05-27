@@ -31,7 +31,7 @@ services.AddSol(Configuration).AddCallistoWithDefaults(configuration => configur
 ```
 
 The classes that will be the root of the document in the database must implement `IDocumentRoot` interface and the nested classes must implement`IDocumentNode`. 
-This allows the library to scan the AppDomain and automatically register the class maps for the objects based on conventions. The convetions are only applied to the class that inherit these interfaces.
+This allows the library to scan the AppDomain and automatically register the class maps for the objects based on conventions. The convetions are only applied to classes that inherit these interfaces.
 
 Callisto uses the concept of operations to provide a consistent way of executing database commands or queries. 
 These operations are:
