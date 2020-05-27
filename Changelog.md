@@ -55,7 +55,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * System.NotSupportedException when adding Vanth.
 
 
-## [1.10.0](https://github.com/LuccasGianesini/solari/releases/tag/v1.10.0) - 2020-05-24
+## [1.10.0] - 2020-05-24
 
 ### Added
 * Loki grpc serilog sink in Titan.
