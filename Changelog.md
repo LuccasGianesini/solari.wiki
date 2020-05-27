@@ -5,6 +5,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 
+## [1.10.2] - 2020-05-27
 ## Changed
 * Callisto connection string connection method now uses the guid representation available in the options. 
 * Default callisto guid representation is now `MongoDB.Bson.GuidRepresentation.Standard`
