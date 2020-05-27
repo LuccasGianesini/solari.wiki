@@ -31,8 +31,10 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Bump App.Metrics.AspNetCore.Tracking from 4.0.0-preview1.0.9 to 4.0.0 #44.
 * Bump App.Metrics from 4.0.0-preview1.0.9 to 4.0.0 #45.
 * Bump App.Metrics.Reporting.InfluxDB from 4.0.0-preview1.0.9 to 4.0.0 #46.
-* Classes `CommonResponse` `CommonErrorResponse` and `CommonDetailedErrorResponse` `ToString()` method now return a JSON.
+* Classes `CommonResponse` `CommonErrorResponse` and `CommonDetailedErrorResponse` `ToString()` method now return the object serialized as JSON.
 * Property ApplicationName in `ApplicationOptions` class is now get only.
+* Changed callisto id property from ObjectId to Guid.
+* Loki Titan sink now has loglevel restriction, batch size limit, queue limit and batching period.
 
 
 ### Removed
