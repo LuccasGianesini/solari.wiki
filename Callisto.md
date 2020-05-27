@@ -17,7 +17,9 @@ Example:
     }
 }
 ```
-All the options can be found in the options section. Be advised that the connection string takes precedence over other options. 
+All the options can be found in the options section. Be advised that the connection string takes precedence over other options, 
+the only option that is currently being applied alog side the connection string is the `GuidRepresentation` option. 
+
 If you are going to use the mass transit integrations, right now a connection string is required.
 
 
@@ -29,8 +31,8 @@ services.AddSol(Configuration).AddCallistoWithDefaults(configuration => configur
                                                                         .RegisterSingletonCollection<IPersonRepository, Personepository, Person>("person"));
 ```
 
-The classes that will makeup the root document in the database must implement `IDocumentRoot` interface and the nested classes must implement`IDocumentNode`. 
-This allows the library to scan the AppDomain and automatically register  class maps for the objects based on conventions. Convetions are only applied to the class that inherit these interfaces.
+The classes that will be the root of the document in the database must implement `IDocumentRoot` interface and the nested classes must implement`IDocumentNode`. 
+This allows the library to scan the AppDomain and automatically register the class maps for the objects based on conventions. The convetions are only applied to the class that inherit these interfaces.
 
 Callisto uses the concept of operations to provide a consistent way of executing database commands or queries. 
 These operations are:
