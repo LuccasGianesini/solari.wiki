@@ -1,7 +1,7 @@
 # Solari Callisto
 ### Description
 
-Callisto provides MongoDb abstractions to provide an organized way of using mongodb in netcoreapp3.1 applications.
+Callisto provides MongoDb abstractions to netcoreapp3.1 applications.
 
 ### Usage
 
