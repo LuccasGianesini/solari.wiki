@@ -5,6 +5,9 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 
+## Changed
+* Callisto connection string connection method now uses the guid representation available in the options. 
+
 ## [1.10.1] - 2020-05-27
 ### Added
 * `CallistoOperationExtensions` class.
