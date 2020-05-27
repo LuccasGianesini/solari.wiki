@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+
+## [1.10.1] - 2020-05-27
 ### Added
 * `CallistoOperationExtensions` class.
 * Installed FluntValidation 8.6.2.
@@ -46,7 +48,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 ### Fixed
 * System.NotSupportedException when adding Vanth.
 
-## [1.10.0](https://github.com/LuccasGianesini/solari/releases/tag/v1.10.0) - 2020-05-14
+## [1.10.0](https://github.com/LuccasGianesini/solari/releases/tag/v1.10.0) - 2020-05-24
 
 ### Added
 * Loki grpc serilog sink in Titan.
