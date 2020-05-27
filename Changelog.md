@@ -7,6 +7,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## Changed
 * Callisto connection string connection method now uses the guid representation available in the options. 
+* Default callisto guid representation is now `MongoDB.Bson.GuidRepresentation.Standard`
+
 
 ## [1.10.1] - 2020-05-27
 ### Added
@@ -47,9 +49,11 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `NullDefinitionMessage` method at `CallistoOperationHelper`.
 * `ÌCallistoOperationFactory` interface.
 * Unnecessary methods and properties from `ICallistoOperation<T>` interface and its implementations.
+* Loki GRPC serilog sink
 
 ### Fixed
 * System.NotSupportedException when adding Vanth.
+
 
 ## [1.10.0](https://github.com/LuccasGianesini/solari/releases/tag/v1.10.0) - 2020-05-24
 
