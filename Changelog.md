@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+## Added
+* Flag to add Hyperion services during `UseHyeperion` call.
 
 ## [1.10.2] - 2020-05-27
 ## Changed
