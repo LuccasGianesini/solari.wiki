@@ -5,18 +5,19 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 
+## [1.10.5] - 2020-05-29
+## Changed
+* `UseSol(this ...)` extension method now returns `IApplicationBuilder` or `IHost` or `IServiceProvider` insted of `ISolariMarshal`
+
+## Fixed
+* Throwing of ArgumentNullException when callisto connection is created.
+
 ## [1.10.4] - 2020-05-29
 ## Added
 * Themis can now be used in apps that don't load the mvc pipeline, by calling `AddThemisWithDeimosOnly(this ISolariBuilder builder)` extension method.
 
-## Changed
-* `UseSol(this ...)` extension method now returns `IApplicationBuilder` or `IHost` or `IServiceProvider` insted of `ISolariMarshal`
-
 ## Removed
 * YamlDotnet package from Ganymede.
-
-## Fixed
-* Throwing of ArgumentNullException when callisto connection is created.
 
 ## [1.10.3] - 2020-05-28
 ## Added
