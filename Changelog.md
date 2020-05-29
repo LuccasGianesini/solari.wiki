@@ -4,8 +4,20 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+
+## [1.10.4] - 2020-05-29
 ## Added
-* Flag to add Hyperion services during `UseHyeperion` call.
+* Themis can now be used in apps that don't load the mvc pipeline, by calling `AddThemisWithDeimosOnly(this ISolariBuilder builder)` extension method.
+  
+## Removed
+* YamlDotnet package from Ganymede.
+
+## [1.10.3] - 2020-05-28
+## Added
+* Flag to add Hyperion services during `UseHyeperion()` call.
+
+## Changed
+* Bump Serilog.Extensions.Hosting from 3.0.0 to 3.1.0 #47
 
 ## [1.10.2] - 2020-05-27
 ## Changed
