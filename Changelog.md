@@ -5,6 +5,10 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 
+## [1.10.6] - 2020-5-30
+## Added
+* Extensions methods that return a maybe of string or a maybe of T in the deserialization stage of a Ganymede response.
+
 ## [1.10.5] - 2020-05-29
 ## Changed
 * `UseSol(this ...)` extension method now returns `IApplicationBuilder` or `IHost` or `IServiceProvider` insted of `ISolariMarshal`
