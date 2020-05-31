@@ -5,7 +5,11 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
 
-## [1.10.6] - 2020-5-30
+## [1.10.7] - 2020-5-31
+## Changed
+* MassTransit message data repository configuration method name.
+  
+## [1.10.6] - 2020-5-31
 ## Added
 * Extensions methods that return a maybe of string or a maybe of T in the deserialization stage of a Ganymede response.
 
