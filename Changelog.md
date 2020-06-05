@@ -3,7 +3,12 @@
 All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
-## [Unreleased](https://github.com/LuccasGianesini/solari/tree/develop)
+## [Unreleased]
+## Changed
+* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview6 to 3.1.1-preview7
+* Bump AspNetCore.HealthChecks.System from 3.1.1 to 3.1.2
+* Bump Consul from 0.7.2.6 to 1.6.1
+
 
 ## [1.10.7] - 2020-5-31
 ## Changed
