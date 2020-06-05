@@ -4,43 +4,43 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased]
-## Changed
+### Changed
 * Bump AspNetCore.HealthChecks.UI from 3.1.1-preview6 to 3.1.1-preview7
 * Bump AspNetCore.HealthChecks.System from 3.1.1 to 3.1.2
 * Bump Consul from 0.7.2.6 to 1.6.1
 
 
 ## [1.10.7] - 2020-5-31
-## Changed
+### Changed
 * MassTransit message data repository configuration method name.
   
 ## [1.10.6] - 2020-5-31
-## Added
+### Added
 * Extensions methods that return a maybe of string or a maybe of T in the deserialization stage of a Ganymede response.
 
 ## [1.10.5] - 2020-05-29
-## Changed
+### Changed
 * `UseSol(this ...)` extension method now returns `IApplicationBuilder` or `IHost` or `IServiceProvider` insted of `ISolariMarshal`
 
-## Fixed
+### Fixed
 * Throwing of ArgumentNullException when callisto connection is created.
 
 ## [1.10.4] - 2020-05-29
-## Added
+### Added
 * Themis can now be used in apps that don't load the mvc pipeline, by calling `AddThemisWithDeimosOnly(this ISolariBuilder builder)` extension method.
 
-## Removed
+### Removed
 * YamlDotnet package from Ganymede.
 
 ## [1.10.3] - 2020-05-28
-## Added
+### Added
 * Flag to add Hyperion services during `UseHyeperion()` call.
 
-## Changed
+### Changed
 * Bump Serilog.Extensions.Hosting from 3.0.0 to 3.1.0 #47
 
 ## [1.10.2] - 2020-05-27
-## Changed
+### Changed
 * Callisto connection string connection method now uses the guid representation available in the options. 
 * Default callisto guid representation is now `MongoDB.Bson.GuidRepresentation.Standard`
 
