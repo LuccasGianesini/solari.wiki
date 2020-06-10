@@ -5,10 +5,20 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased]
 ### Changed
-* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview6 to 3.1.1-preview7
-* Bump AspNetCore.HealthChecks.System from 3.1.1 to 3.1.2
-* Bump Consul from 0.7.2.6 to 1.6.1
-
+* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview6 to 3.1.1-preview7 # 62
+* Bump AspNetCore.HealthChecks.System from 3.1.1 to 3.1.2 #61
+* Bump Consul from 0.7.2.6 to 1.6.1 # 63
+* Bump Microsoft.Extensions.DependencyInjection from 3.1.4 to 3.1.5 #75
+* Bump Microsoft.Extensions.Configuration.Binder from 3.1.4 to 3.1.5 #74
+* Bump Microsoft.Extensions.Configuration from 3.1.4 to 3.1.5 #73
+* Bump Microsoft.Extensions.Http.Polly from 3.1.4 to 3.1.5 #72
+* Bump Microsoft.Extensions.Options from 3.1.4 to 3.1.5 #71
+* Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.4 to 3.1.5 #70
+* Bump Microsoft.Extensions.Caching.Abstractions from 3.1.4 to 3.1.5 #69
+* Bump Consul from 1.6.1 to 1.6.1.1 #68
+* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview7 to 3.1.1 #67
+* Bump AspNetCore.HealthChecks.UI.InMemory.Storage from 3.1.1-preview3 to 3.1.1 #66
+* Bump AspNetCore.HealthChecks.UI.Client from 3.1.1-preview3 to 3.1.1 #65
 
 ## [1.10.7] - 2020-5-31
 ### Changed
