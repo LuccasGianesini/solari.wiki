@@ -11,7 +11,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [1.10.9] - 2020-06-11
 ### Fix
-* ArgumentNullException when configuring Ceres with no value provided for InfluxDb.
+* ArgumentNullException when configuring Ceres when no value is provided for InfluxDb.
 
 ## [1.10.8] - 2020-06-11
 ### Added
