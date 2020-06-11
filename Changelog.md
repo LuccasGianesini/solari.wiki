@@ -5,6 +5,10 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased]
 
+## [1.10.11] - 2020-06-11
+### Fix
+* Messaga data repository not being added to the DI container.
+
 ## [1.10.10] - 2020-06-11
 ### Fix
 * TitanException when configuring logger.
