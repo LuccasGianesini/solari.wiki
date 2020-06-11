@@ -3,7 +3,10 @@
 All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
-## [Unrelease]
+## [1.10.10] - 2020-06-11
+### Fix
+* TitanException when configuring logger.
+
 ## [1.10.9] - 2020-06-11
 ### Fix
 * ArgumentNullException when configuring Ceres with no value provided for InfluxDb.
