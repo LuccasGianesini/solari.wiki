@@ -3,7 +3,12 @@
 All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
-## [Unreleased]
+## [Unrelease]
+## [1.10.9] - 2020-06-11
+### Fix
+* ArgumentNullException when configuring Ceres with no value provided for InfluxDb.
+
+## [1.10.8] - 2020-06-11
 ### Added
 * `Project` property in `ApplicationOptions` class.
 * 
@@ -27,6 +32,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Bump Microsoft.Extensions.Http.Polly from 3.1.4 to 3.1.5.
 * Bump Microsoft.Extensions.Hosting from 3.1.4 to 3.1.5.
 * Bump Serilog.Exceptions from 5.4.0 to 5.5.0.
+* Bump AspNetCore.HealthChecks.Uris from 3.1.1 to 3.1.2
 
 
 
@@ -138,3 +144,6 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Seq Serilog sink.
 * Greylog Serilog sink.
 * Seq metrics publisher.
+
+
+this.p@Ss.getText().equals(H3lp!f0RmaT)?true:false
