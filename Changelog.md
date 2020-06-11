@@ -4,21 +4,31 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased]
+### Added
+* `Project` property in `ApplicationOptions` class.
+* 
 ### Changed
-* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview6 to 3.1.1-preview7 # 62
-* Bump AspNetCore.HealthChecks.System from 3.1.1 to 3.1.2 #61
-* Bump Consul from 0.7.2.6 to 1.6.1 # 63
-* Bump Microsoft.Extensions.DependencyInjection from 3.1.4 to 3.1.5 #75
-* Bump Microsoft.Extensions.Configuration.Binder from 3.1.4 to 3.1.5 #74
-* Bump Microsoft.Extensions.Configuration from 3.1.4 to 3.1.5 #73
-* Bump Microsoft.Extensions.Http.Polly from 3.1.4 to 3.1.5 #72
-* Bump Microsoft.Extensions.Options from 3.1.4 to 3.1.5 #71
-* Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.4 to 3.1.5 #70
-* Bump Microsoft.Extensions.Caching.Abstractions from 3.1.4 to 3.1.5 #69
-* Bump Consul from 1.6.1 to 1.6.1.1 #68
-* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview7 to 3.1.1 #67
-* Bump AspNetCore.HealthChecks.UI.InMemory.Storage from 3.1.1-preview3 to 3.1.1 #66
-* Bump AspNetCore.HealthChecks.UI.Client from 3.1.1-preview3 to 3.1.1 #65
+* `ApplicationName` at `ApplicationOptions` class is now required.
+* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview6 to 3.1.1-preview7 # 62.
+* Bump AspNetCore.HealthChecks.System from 3.1.1 to 3.1.2 #61.
+* Bump Consul from 0.7.2.6 to 1.6.1 # 63.
+* Bump Microsoft.Extensions.DependencyInjection from 3.1.4 to 3.1.5 #75.
+* Bump Microsoft.Extensions.Configuration.Binder from 3.1.4 to 3.1.5 #74.
+* Bump Microsoft.Extensions.Configuration from 3.1.4 to 3.1.5 #73.
+* Bump Microsoft.Extensions.Http.Polly from 3.1.4 to 3.1.5 #72.
+* Bump Microsoft.Extensions.Options from 3.1.4 to 3.1.5 #71.
+* Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.4 to 3.1.5 #70.
+* Bump Microsoft.Extensions.Caching.Abstractions from 3.1.4 to 3.1.5 #69.
+* Bump Consul from 1.6.1 to 1.6.1.1 #68.
+* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview7 to 3.1.1 #67.
+* Bump AspNetCore.HealthChecks.UI.InMemory.Storage from 3.1.1-preview3 to 3.1.1 #66.
+* Bump AspNetCore.HealthChecks.UI.Client from 3.1.1-preview3 to 3.1.1 #65.
+* Bump Microsoft.Extensions.Http from 3.1.4 to 3.1.5.
+* Bump Microsoft.Extensions.Http.Polly from 3.1.4 to 3.1.5.
+* Bump Microsoft.Extensions.Hosting from 3.1.4 to 3.1.5.
+* Bump Serilog.Exceptions from 5.4.0 to 5.5.0.
+
+
 
 ## [1.10.7] - 2020-5-31
 ### Changed
@@ -30,7 +40,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [1.10.5] - 2020-05-29
 ### Changed
-* `UseSol(this ...)` extension method now returns `IApplicationBuilder` or `IHost` or `IServiceProvider` insted of `ISolariMarshal`
+* `UseSol(this ...)` extension method now returns `IApplicationBuilder` or `IHost` or `IServiceProvider` insted of `ISolariMarshal`.
 
 ### Fixed
 * Throwing of ArgumentNullException when callisto connection is created.
@@ -47,12 +57,12 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Flag to add Hyperion services during `UseHyeperion()` call.
 
 ### Changed
-* Bump Serilog.Extensions.Hosting from 3.0.0 to 3.1.0 #47
+* Bump Serilog.Extensions.Hosting from 3.0.0 to 3.1.0 #47.
 
 ## [1.10.2] - 2020-05-27
 ### Changed
 * Callisto connection string connection method now uses the guid representation available in the options. 
-* Default callisto guid representation is now `MongoDB.Bson.GuidRepresentation.Standard`
+* Default callisto guid representation is now `MongoDB.Bson.GuidRepresentation.Standard`.
 
 
 ## [1.10.1] - 2020-05-27
@@ -68,7 +78,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `ICallistoInsertOperationFactory` interface and implementation.
 * Property `ConnectionString` on `CallistoConnectorOptions` class.
 * Ability to connect to mongodb using a connection string.
-* ExceptionHandling middleware (Vanth)
+* ExceptionHandling middleware (Vanth).
 
 ### Changed
 * Renamed `DefaultCallistoInsert<T>` to `DefaultCallistoInsertOne<T>` and `IDefaultCallistoInsert<T>` to `IDefaultCallistoInsertOne<T>`.
@@ -94,7 +104,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * `NullDefinitionMessage` method at `CallistoOperationHelper`.
 * `ÌCallistoOperationFactory` interface.
 * Unnecessary methods and properties from `ICallistoOperation<T>` interface and its implementations.
-* Loki GRPC serilog sink
+* Loki GRPC serilog sink.
 
 ### Fixed
 * System.NotSupportedException when adding Vanth.
@@ -109,11 +119,11 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 ### Changed
 * `ToLowerInvariant()` to `ToUpperInvariant()` in `TitanLibHelper.GetLogLevel()`.
 * `ToLowerInvariant()` to `ToUpperInvariant()` in GraylogOptions class methods `GetMessageIdGeneratorType()` and `GetTransportType()`.
-* Bump Microsoft.Extensions.Configuration from 3.1.3 to 3.1.4
-* Bump Microsoft.Extensions.DependencyInjection from 3.1.3 to 3.1.4
-* Bump NSwag.AspNetCore from 13.4.2 to 13.5.0
-* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview4 to 3.1.1-preview6
-* Bump Microsoft.Extensions.Options from 3.1.3 to 3.1.4
+* Bump Microsoft.Extensions.Configuration from 3.1.3 to 3.1.4.
+* Bump Microsoft.Extensions.DependencyInjection from 3.1.3 to 3.1.4.
+* Bump NSwag.AspNetCore from 13.4.2 to 13.5.0.
+* Bump AspNetCore.HealthChecks.UI from 3.1.1-preview4 to 3.1.1-preview6.
+* Bump Microsoft.Extensions.Options from 3.1.3 to 3.1.4.
 * Bump Microsoft.Extensions.Options.ConfigurationExtensions from 3.1.3 to 3.1.4.
 * Bump AspNetCore.HealthChecks.Publisher.Prometheus from 3.1.1 to 3.1.3.
 * Bump Microsoft.Extensions.Configuration.Binder from 3.1.3 to 3.1.4.
