@@ -4,10 +4,33 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased]
+### Breaking Changes
+* Renamed CommonResponse to Result.
+* Renamed CommonErrorResponse to Error.
+* Renamed CommonDetailedErrorReponse to ErrorDetail.
+* Renamed ICommonResponseFactory to IResultFactory.
+* Renamed ICommonResponseBuilder to IResultBuilder.
+* Renamed ICommonErrorReponseBuilder to IErrorBuilder.
+* Renamed ICommonDetailedErrorReponseBuilder to IDetailedErrorBuilder.
+
+### Changed
+* Bump Serilog.Sinks.Loki from 2.0.0 to 2.1.0.
+* Bump App.Metrics.AspNetCore.Endpoints from 4.0.0 to 4.1.0.
+* Bump App.Metrics.AspNetCore.Hosting from 4.0.0 to 4.1.0.
+* Bump App.Metrics.AspNetCore.Mvc from 4.0.0 to 4.1.0.
+* Bump App.Metrics.AspNetCore.Tracking from 4.0.0 to 4.1.0.
+* Bump App.Metrics.Extensions.DependencyInjection from 4.0.0 to 4.1.0.
+* Bump App.Metrics.Extensions.Hosting from 4.0.0 to 4.1.0.
+* Bump App.Metrics.Formatters.InfluxDB from 4.0.0 to 4.1.0.
+* Bump App.Metrics.Formatters.Prometheus from 4.0.0 to 4.1.0.
+* Bump App.Metrics.Reporting.InfluxDB from 4.0.0 to 4.1.0.
+* Bump Jaeger from 0.3.7 to 0.4.0.
+* Bump MassTransit.MongoDb from 6.3.2 to 7.0.0.
+* Bump VaultSharp from 1.4.0.3 to 1.4.0.4.
 
 ## [1.10.11] - 2020-06-11
 ### Fix
-* Messaga data repository not being added to the DI container.
+* Message data repository not being added to the DI container.
 
 ## [1.10.10] - 2020-06-11
 ### Fix
