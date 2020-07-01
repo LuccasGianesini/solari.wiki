@@ -5,11 +5,11 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [1.10.13] - 2020-07-01
 ### Breaking Changes
-* Renamed `MongoDbRepositoryWithCallisto` to `CallistoSagaRepository`
-* Renamed `MessageDataRepositoryWithCallisto` to `CallistoMessageDataRepository`
+* Renamed `MongoDbRepositoryWithCallisto` to `CallistoSagaRepository`.
+* Renamed `MessageDataRepositoryWithCallisto` to `CallistoMessageDataRepository`.
 
 ### Changed
-* Deprecated IVersionSaga interface for ISagaVersion
+* Deprecated `IVersionSaga` interface for `ISagaVersion`.
 
 ### Added
 * MassTransitStorageConfiguration property on `CallistoConnectorOptions`.
@@ -17,8 +17,8 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [1.10.12] - 2020-06-30
 ### Breaking Changes
-* Renamed `CommonResponse` to Result.
-* Renamed `CommonErrorResponse` to Error.
+* Renamed `CommonResponse` to `Result`.
+* Renamed `CommonErrorResponse` to `Error`.
 * Renamed `CommonDetailedErrorReponse` to `ErrorDetail`.
 * Renamed `ICommonResponseFactory` to `IResultFactory`.
 * Renamed `ICommonResponseBuilder` to `IResultBuilder`.
