@@ -196,6 +196,3 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Seq Serilog sink.
 * Greylog Serilog sink.
 * Seq metrics publisher.
-
-
-this.p@Ss.getText().equals(H3lp!f0RmaT)?true:false
