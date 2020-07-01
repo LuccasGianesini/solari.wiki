@@ -4,14 +4,25 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased]
+
+## [1.10.13] - 2020-07-01
 ### Breaking Changes
-* Renamed CommonResponse to Result.
-* Renamed CommonErrorResponse to Error.
-* Renamed CommonDetailedErrorReponse to ErrorDetail.
-* Renamed ICommonResponseFactory to IResultFactory.
-* Renamed ICommonResponseBuilder to IResultBuilder.
-* Renamed ICommonErrorReponseBuilder to IErrorBuilder.
-* Renamed ICommonDetailedErrorReponseBuilder to IDetailedErrorBuilder.
+* Renamed `MongoDbRepositoryWithCallisto` to `CallistoSagaRepository`
+* Renamed `MessageDataRepositoryWithCallisto` to `CallistoMessageDataRepository`
+
+### Added
+* MassTransitStorageConfiguration property on `CallistoConnectorOptions`.
+* `MassTransitOptions`class.
+
+## [1.10.12] - 2020-06-30
+### Breaking Changes
+* Renamed `CommonResponse` to Result.
+* Renamed `CommonErrorResponse` to Error.
+* Renamed `CommonDetailedErrorReponse` to `ErrorDetail`.
+* Renamed `ICommonResponseFactory` to `IResultFactory`.
+* Renamed `ICommonResponseBuilder` to `IResultBuilder`.
+* Renamed `ICommonErrorReponseBuilder` to `IErrorBuilder`.
+* Renamed `ICommonDetailedErrorReponseBuilder` to `IDetailedErrorBuilder`.
 
 ### Changed
 * Bump Serilog.Sinks.Loki from 2.0.0 to 2.1.0.
