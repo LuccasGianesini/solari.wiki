@@ -8,6 +8,9 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 * Renamed `MongoDbRepositoryWithCallisto` to `CallistoSagaRepository`
 * Renamed `MessageDataRepositoryWithCallisto` to `CallistoMessageDataRepository`
 
+### Changed
+* Deprecated IVersionSaga interface for ISagaVersion
+
 ### Added
 * MassTransitStorageConfiguration property on `CallistoConnectorOptions`.
 * `MassTransitOptions`class.
