@@ -3,6 +3,14 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased]
 
+## [1.10.14] - 2020-07-01
+### Added
+* Enabled property in `HyperionConfigurationProviderOptions`. 
+
+### Changed
+* Hyperion configuration provider now checks to see if it was explicitly enabled by the user.
+
+
 ## [1.10.13] - 2020-07-01
 ### Breaking Changes
 * Renamed `MongoDbRepositoryWithCallisto` to `CallistoSagaRepository`.
