@@ -2,6 +2,16 @@ All notable changes to this project will be documented in this file.
 The format is based on Keep a Changelog, and this project adheres to Semantic Versioning
 
 ## [Unreleased]
+### Changed
+- C# lang version do 9
+- Result is now a record with init only properties
+
+### Fixed
+- Fixed project name null or empty check.
+
+### Added
+- Solari.Vanth.Tests
+- SimpleResult class and interface
 
 ## [2.10.10] -2020-09-01
 
